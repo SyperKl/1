@@ -118,7 +118,7 @@ const today = new Intl.DateTimeFormat('ru-RU', {
 
       <section class="welcome">
         <div>
-          <p class="eyebrow">ТВОЙ ПРОСТРАНСТВО ДЛЯ ИДЕЙ</p>
+          <p class="eyebrow">ПРОСТРАНСТВО ДЛЯ ТВОИХ ИДЕЙ</p>
           <h1>Планы на сегодня<span>.</span></h1>
           <p class="welcome-copy">Большие дела начинаются с маленьких шагов.</p>
         </div>
